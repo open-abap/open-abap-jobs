@@ -15,12 +15,18 @@ CLASS cl_bgmc_process IMPLEMENTATION.
     ENDIF.
   ENDMETHOD.
 
+  METHOD if_bgmc_process_single_op~set_operation.
+    ro_process = me.
+  ENDMETHOD.
+
   METHOD if_bgmc_process_single_op~set_name.
     name = iv_name.
+    ro_process = me.
   ENDMETHOD.
 
   METHOD if_bgmc_process_single_op~set_operation_tx_uncontrolled.
     operation = iv_operation.
+    ro_process = me.
   ENDMETHOD.
 
 ENDCLASS.
