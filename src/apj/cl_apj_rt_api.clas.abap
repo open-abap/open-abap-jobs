@@ -1,15 +1,15 @@
 CLASS cl_apj_rt_api DEFINITION PUBLIC FINAL CREATE PUBLIC.
   PUBLIC SECTION.
     TYPES ty_job_status TYPE c LENGTH 1.
-    TYPES ty_job_status_text TYPE c LENGTH 255.
+    TYPES ty_job_status_text TYPE c LENGTH 30.
     TYPES ty_jobcount TYPE c LENGTH 8.
     TYPES ty_jobname TYPE c LENGTH 32.
 
     TYPES ty_template_name TYPE c LENGTH 40.
     " Structure component types and table keys: signature not verified.
-    TYPES ty_job_text TYPE c LENGTH 255.
+    TYPES ty_job_text TYPE c LENGTH 120.
     TYPES ty_username TYPE c LENGTH 12.
-    TYPES ty_catalog_name TYPE c LENGTH 32.
+    TYPES ty_catalog_name TYPE c LENGTH 40.
     TYPES: BEGIN OF ty_start_info,
              start_immediately TYPE abap_bool,
            END OF ty_start_info.
